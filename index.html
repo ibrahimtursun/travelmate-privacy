@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelMate - Privacy Policy</title>
+    <style>
+        :root {
+            --navy: #1B2838;
+            --teal: #2EC4B6;
+            --bg: #F4F6F8;
+            --text: #1B2838;
+            --text-secondary: #5A6A7A;
+            --card-bg: #FFFFFF;
+            --border: #E2E8F0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--navy) 0%, #2A3F56 100%);
+            color: white;
+            padding: 48px 24px 40px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        header p {
+            font-size: 14px;
+            opacity: 0.78;
+        }
+
+        .lang-toggle {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 18px;
+        }
+
+        .lang-btn {
+            padding: 6px 18px;
+            border-radius: 20px;
+            border: 1.5px solid rgba(255,255,255,0.35);
+            background: transparent;
+            color: white;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .lang-btn.active {
+            background: var(--teal);
+            border-color: var(--teal);
+        }
+
+        .lang-btn:hover:not(.active) {
+            border-color: rgba(255,255,255,0.6);
+        }
+
+        main {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 32px 20px 80px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 16px;
+            padding: 32px 28px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.06), 0 4px 12px rgba(0,0,0,0.04);
+        }
+
+        .section {
+            margin-bottom: 28px;
+        }
+
+        .section:last-child {
+            margin-bottom: 0;
+        }
+
+        h2 {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        h2 .num {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 26px;
+            height: 26px;
+            border-radius: 8px;
+            background: rgba(46, 196, 182, 0.12);
+            color: var(--teal);
+            font-size: 13px;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        p {
+            font-size: 15px;
+            color: var(--text-secondary);
+            margin-bottom: 10px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 8px 0 10px;
+        }
+
+        ul li {
+            font-size: 15px;
+            color: var(--text-secondary);
+            padding: 4px 0 4px 20px;
+            position: relative;
+        }
+
+        ul li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 12px;
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--teal);
+        }
+
+        .divider {
+            height: 1px;
+            background: var(--border);
+            margin: 24px 0;
+        }
+
+        .contact-box {
+            background: rgba(46, 196, 182, 0.08);
+            border-radius: 12px;
+            padding: 16px 20px;
+            text-align: center;
+        }
+
+        .contact-box a {
+            color: var(--teal);
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .contact-box a:hover {
+            text-decoration: underline;
+        }
+
+        .updated {
+            text-align: center;
+            font-size: 13px;
+            color: var(--text-secondary);
+            margin-top: 24px;
+            opacity: 0.7;
+        }
+
+        footer {
+            text-align: center;
+            padding: 24px;
+            font-size: 13px;
+            color: var(--text-secondary);
+            opacity: 0.6;
+        }
+
+        @media (max-width: 480px) {
+            header { padding: 36px 16px 32px; }
+            header h1 { font-size: 24px; }
+            main { padding: 20px 14px 60px; }
+            .card { padding: 24px 20px; border-radius: 14px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 id="page-title">Privacy Policy</h1>
+        <p id="page-subtitle">TravelMate</p>
+        <div class="lang-toggle">
+            <button class="lang-btn active" id="btn-en" onclick="switchLang('en')">English</button>
+            <button class="lang-btn" id="btn-tr" onclick="switchLang('tr')">Turkish</button>
+        </div>
+    </header>
+
+    <main>
+        <div class="card">
+            <!-- EN Content -->
+            <div id="content-en">
+                <p style="color: var(--text); font-weight: 600;">TravelMate ("the App") is developed by Ibrahim Tursun. This policy explains what data we collect, how we use it, and your rights.</p>
+
+                <div class="divider"></div>
+
+                <div class="section">
+                    <h2><span class="num">1</span> Data We Collect</h2>
+                    <p>When you create an account, we collect:</p>
+                    <ul>
+                        <li>Email address and display name (for authentication)</li>
+                        <li>Profile photo (stored as compressed image data, optional)</li>
+                        <li>Travel preferences (interests, pace, budget, companion, age range)</li>
+                        <li>Saved cities, visited places, trip dates, and plan notes</li>
+                    </ul>
+                    <p>All data is linked to your account and stored in Google Firebase Firestore.</p>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="section">
+                    <h2><span class="num">2</span> How We Use Your Data</h2>
+                    <p>Your data is used solely to provide the App's core functionality:</p>
+                    <ul>
+                        <li>Authentication and account management</li>
+                        <li>Personalized city recommendations based on your travel preferences</li>
+                        <li>Saving and syncing your trip plans across devices</li>
+                        <li>Showing notifications about your upcoming trips</li>
+                    </ul>
+                    <p>We do not sell, share, or transfer your data to third parties for advertising or marketing purposes.</p>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="section">
+                    <h2><span class="num">3</span> Third-Party Services</h2>
+                    <p>The App uses the following third-party services:</p>
+                    <ul>
+                        <li>Firebase Authentication & Firestore (Google) &mdash; for account management and data storage</li>
+                        <li>Google Sign-In &mdash; as an optional authentication method</li>
+                        <li>Sign in with Apple &mdash; as an optional authentication method</li>
+                        <li>Open-Meteo &mdash; for anonymous weather data (no personal data is sent)</li>
+                    </ul>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="section">
+                    <h2><span class="num">4</span> Data Storage & Security</h2>
+                    <p>Your data is stored on Firebase Firestore servers. Profile photos are stored as Base64-encoded data within your Firestore user document. All communication uses HTTPS encryption.</p>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="section">
+                    <h2><span class="num">5</span> Data Retention & Deletion</h2>
+                    <p>Your data is retained as long as your account exists. You can delete your account at any time from the Profile screen. When you delete your account:</p>
+                    <ul>
+                        <li>Your Firebase Authentication record is permanently removed</li>
+                        <li>Your Firestore user document (preferences, trips, profile photo) is permanently deleted</li>
+                    </ul>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="section">
+                    <h2><span class="num">6</span> Tracking & Analytics</h2>
+                    <p>The App does not track you across other apps or websites. We do not use advertising identifiers or analytics SDKs.</p>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="section">
+                    <h2><span class="num">7</span> Children's Privacy</h2>
+                    <p>The App is not directed at children under 13. We do not knowingly collect data from children.</p>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="section">
+                    <h2><span class="num">8</span> Your Rights</h2>
+                    <p>You have the right to:</p>
+                    <ul>
+                        <li>Access your data (visible in the App)</li>
+                        <li>Delete your data (via account deletion in Profile)</li>
+                        <li>Export your data (contact us)</li>
+                    </ul>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="section">
+                    <h2><span class="num">9</span> Changes to This Policy</h2>
+                    <p>We may update this policy from time to time. The latest version is always available within the App.</p>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="section">
+                    <h2><span class="num">10</span> Contact</h2>
+                    <div class="contact-box">
+                        <p style="margin-bottom: 4px;">For questions about this privacy policy, contact us at:</p>
+                        <a href="mailto:travelmate.app.contact@gmail.com">travelmate.app.contact@gmail.com</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TR Content -->
+            <div id="content-tr" style="display: none;">
+                <p style="color: var(--text); font-weight: 600;">TravelMate ("Uygulama"), Ibrahim Tursun tarafindan gelistirilmistir. Bu politika hangi verileri topladigimizi, nasil kullandigimizi ve haklarinizi aciklar.</p>
+
+                <div class="divider"></div>
+
+                <div class="section">
+                    <h2><span class="num">1</span> Topladigimiz Veriler</h2>
+                    <p>Hesap olusturdugunuzda su bilgileri toplariz:</p>
+                    <ul>
+                        <li>E-posta adresi ve gorunen ad (kimlik dogrulama icin)</li>
+                        <li>Profil fotografi (sikistirilmis goruntu verisi olarak saklanir, istege bagli)</li>
+                        <li>Seyahat tercihleri (ilgi alanlari, tempo, butce, seyahat arkadasi, yas araligi)</li>
+                        <li>Kaydedilen sehirler, gezilen yerler, gezi tarihleri ve plan notlari</li>
+                    </ul>
+                    <p>Tum veriler hesabiniza baglidir ve Google Firebase Firestore'da saklanir.</p>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="section">
+                    <h2><span class="num">2</span> Verilerinizi Nasil Kullaniyoruz</h2>
+                    <p>Verileriniz yalnizca Uygulamanin temel islevselligini saglamak icin kullanilir:</p>
+                    <ul>
+                        <li>Kimlik dogrulama ve hesap yonetimi</li>
+                        <li>Seyahat tercihlerinize gore kisisellestirilmis sehir onerileri</li>
+                        <li>Gezi planlarinizi cihazlar arasinda kaydetme ve senkronize etme</li>
+                        <li>Yaklasan gezileriniz hakkinda bildirim gosterme</li>
+                    </ul>
+                    <p>Verilerinizi reklam veya pazarlama amaciyla ucuncu taraflara satmiyor, paylasimiyor veya aktarmiyoruz.</p>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="section">
+                    <h2><span class="num">3</span> Ucuncu Taraf Hizmetler</h2>
+                    <p>Uygulama asagidaki ucuncu taraf hizmetleri kullanir:</p>
+                    <ul>
+                        <li>Firebase Authentication & Firestore (Google) &mdash; hesap yonetimi ve veri depolama</li>
+                        <li>Google ile Giris &mdash; istege bagli kimlik dogrulama yontemi</li>
+                        <li>Apple ile Giris &mdash; istege bagli kimlik dogrulama yontemi</li>
+                        <li>Open-Meteo &mdash; anonim hava durumu verisi (kisisel veri gonderilmez)</li>
+                    </ul>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="section">
+                    <h2><span class="num">4</span> Veri Depolama ve Guvenlik</h2>
+                    <p>Verileriniz Firebase Firestore sunucularinda saklanir. Profil fotograflari, Firestore kullanici belgeniz icinde Base64 kodlamali veri olarak saklanir. Tum iletisim HTTPS sifreleme ile korunur.</p>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="section">
+                    <h2><span class="num">5</span> Veri Saklama ve Silme</h2>
+                    <p>Verileriniz hesabiniz var oldugu surece saklanir. Hesabinizi istediginiz zaman Profil ekranindan silebilirsiniz. Hesabinizi sildiginizde:</p>
+                    <ul>
+                        <li>Firebase Authentication kaydiniz kalici olarak kaldirilir</li>
+                        <li>Firestore kullanici belgeniz (tercihler, geziler, profil fotografi) kalici olarak silinir</li>
+                    </ul>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="section">
+                    <h2><span class="num">6</span> Izleme ve Analitik</h2>
+                    <p>Uygulama sizi diger uygulama veya web sitelerinde izlemez. Reklam tanimlayicilari veya analitik SDK'lari kullanmiyoruz.</p>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="section">
+                    <h2><span class="num">7</span> Cocuklarin Gizliligi</h2>
+                    <p>Uygulama 13 yasinin altindaki cocuklara yonelik degildir. Cocuklardan bilerek veri toplamiyoruz.</p>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="section">
+                    <h2><span class="num">8</span> Haklariniz</h2>
+                    <p>Su haklara sahipsiniz:</p>
+                    <ul>
+                        <li>Verilerinize erisim (Uygulama icinde gorunur)</li>
+                        <li>Verilerinizi silme (Profil'deki hesap silme ile)</li>
+                        <li>Verilerinizi disa aktarma (bizimle iletisime gecin)</li>
+                    </ul>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="section">
+                    <h2><span class="num">9</span> Bu Politikadaki Degisiklikler</h2>
+                    <p>Bu politikayi zaman zaman guncelleyebiliriz. En guncel surum her zaman Uygulama icinden erisilebilir.</p>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="section">
+                    <h2><span class="num">10</span> Iletisim</h2>
+                    <div class="contact-box">
+                        <p style="margin-bottom: 4px;">Bu gizlilik politikasi hakkinda sorulariniz icin bize ulasin:</p>
+                        <a href="mailto:travelmate.app.contact@gmail.com">travelmate.app.contact@gmail.com</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <p class="updated" id="updated-text">Last updated: May 2026</p>
+    </main>
+
+    <footer>
+        TravelMate &copy; 2026 Ibrahim Tursun
+    </footer>
+
+    <script>
+        function switchLang(lang) {
+            document.getElementById('content-en').style.display = lang === 'en' ? 'block' : 'none';
+            document.getElementById('content-tr').style.display = lang === 'tr' ? 'block' : 'none';
+            document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+            document.getElementById('btn-tr').classList.toggle('active', lang === 'tr');
+            document.getElementById('page-title').textContent = lang === 'en' ? 'Privacy Policy' : 'Gizlilik Politikasi';
+            document.getElementById('updated-text').textContent = lang === 'en' ? 'Last updated: May 2026' : 'Son guncelleme: Mayis 2026';
+            document.documentElement.lang = lang;
+        }
+    </script>
+</body>
+</html>
